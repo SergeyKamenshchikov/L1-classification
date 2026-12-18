@@ -6,3 +6,4 @@ joblib==1.6.0
 threadpoolctl==3.8.0
 pymorphy3==2.0.6
 pymorphy3-dicts-ru==2.4.417150.4580142
+streamlit
